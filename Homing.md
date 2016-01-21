@@ -1,0 +1,1 @@
+This page should point to the [[Home|Home]] page.
